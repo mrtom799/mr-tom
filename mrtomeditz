@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr Tom Editz | Portfolio</title>
+    <style>
+        :root {
+            --primary: #ff0000;
+            --dark: #0f0f0f;
+            --light: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            padding: 40px 20px;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://youtube.com');
+            background-size: cover;
+            border-bottom: 3px solid var(--primary);
+        }
+        h1 { margin: 0; font-size: 2.5rem; letter-spacing: 2px; }
+        .social-links { margin-top: 20px; }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .ig { background: #E1306C; color: white; }
+        .yt { background: #FF0000; color: white; }
+        .wa { background: #25D366; color: white; }
+        
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 0 20px;
+        }
+        .video-card {
+            background: #1e1e1e;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            border: 1px solid #333;
+        }
+        .video-card:hover { transform: scale(1.03); border-color: var(--primary); }
+        .video-card iframe { width: 100%; height: 500px; border: none; }
+        .video-num { padding: 10px; font-size: 0.9rem; color: #888; }
+
+        footer { padding: 40px; color: #666; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MR TOM EDITZ</h1>
+    <div class="social-links">
+        <a href="https://www.instagram.com/mr__ashish__99__" class="btn ig" target="_blank">Instagram</a>
+        <a href="https://youtube.com/@mrtomeditz" class="btn yt" target="_blank">YouTube</a>
+        <a href="https://wa.me/917992751245?text=Hi%20bro,%20I%20saw%20your%20edits%20🔥" class="btn wa" target="_blank">WhatsApp Me</a>
+    </div>
+</header>
+
+<div class="container">
+    <!-- Videos 35 down to 1 -->
+    <div class="video-card"><div class="video-num">Video 35</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 34</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 33</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 32</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 31</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 30</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 29</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 28</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 27</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 26</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 25</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 24</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 23</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 22</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 21</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 20</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 19</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 18</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 17</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 16</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 15</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 14</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 13</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 12</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 11</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 10</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 9</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 8</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 7</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 6</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 5</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 4</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 3</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 2</div><iframe src="https://youtube.com"></iframe></div>
+    <div class="video-card"><div class="video-num">Video 1</div><iframe src="https://youtube.com"></iframe></div>
+</div>
+
+<footer>
+    &copy; 2024 Mr Tom Editz. All Rights Reserved.
+</footer>
+
+</body>
+</html>
